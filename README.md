@@ -23,7 +23,7 @@ A simple restaurant menu webpage created using HTML5 as part of my Web Developme
 
 ## Author
 **S. K. Manoj**  
-Student, UpGrad School of Technology
+
 
 ## Credits
 - Images: Unsplash
