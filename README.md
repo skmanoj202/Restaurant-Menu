@@ -21,12 +21,6 @@ A simple restaurant menu webpage created using HTML5 as part of my Web Developme
 1. Download or clone the repository.
 2. Open `index.html` in your browser.
 
-## Author
-**S. K. Manoj**  
 
-
-## Credits
-- Images: Unsplash
-- Video: Pexels
 
 **Good food, good mood! ❤️**
